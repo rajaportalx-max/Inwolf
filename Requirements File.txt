@@ -1,0 +1,11 @@
+telethon
+requests
+qrcode
+gTTS
+yt-dlp
+Pillow
+python-dotenv
+python-telegram-bot
+psutil
+aiogram
+pyTelegramBotAPI
