@@ -77,22 +77,18 @@ API_PROVIDERS = [
         "params": {},
         "cooldown_sec": 120,
     },
-        {
-        "name": "NumLookupAPI_2",
+    {
+        "name": "NumLookupAPI_3",
         "enabled": True,
         "type": "numlookup",
         "url": "https://api.numlookupapi.com/v1/validate/{phone}",
         "method": "GET",
         "headers": {
-            "apikey": "num_live_pyBJ3LNlnKVMIVQpp1zS3dBHfVeoGB5afnZac3bO",
+            "apikey": "num_live_b81kcKm660pAgnlQryvOvKPePRiA7tRLre7f57RY",
             "Accept": "application/json",
         },
         "params": {},
         "cooldown_sec": 120,
-    },
-
-]
-"cooldown_sec": 120,
     },
 ]
 
