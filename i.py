@@ -91,7 +91,7 @@ API_PROVIDERS = [
         "cooldown_sec": 120,
     },
 ]
-cooldown_sec": 120,
+"cooldown_sec": 120,
     },
 ]
 
